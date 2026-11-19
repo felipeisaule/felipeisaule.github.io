@@ -16,7 +16,8 @@ You can also see my publications on my [Orcid](https://orcid.org/0000-0003-1810-
 
 ### Preprints
 
-* S. Henríquez Lira, **F. Isaule**, M. HvE Groves, F. J. Peña, P. Vargas, T. Fogarty, _Quantum Statistical Thermal Engine at the BCS-BEC crossover_. [arXiv: 2609.37592](https://arxiv.org/abs/2609.37592).
+* **F. Isaule**, J. E. Bernate, F. J. Peña, P. Vargas, and T. Fogarty, _A Bose-Hubbard quantum thermal machine_. [arXiv: 2611.24483](https://arxiv.org/abs/2611.24483).
+* S. Henríquez Lira, **F. Isaule**, M. HvE Groves, F. J. Peña, P. Vargas, and T. Fogarty, _Quantum Statistical Thermal Engine at the BCS-BEC crossover_. [arXiv: 2609.37592](https://arxiv.org/abs/2609.37592).
 
 ### Publications
 
