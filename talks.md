@@ -13,6 +13,7 @@ classes: wide
 
 ### Selected Talks at conferences and seminars
 
+* 24/11/2026, [_Optimal control for dipolar Hubbard rings_](https://raw.githubusercontent.com/felipeisaule/felipeisaule.github.io/main/files/talks/2026_DipolarQOC_SOCHIFI.pdf), at [_XXV Simposio Chileno de Física_](https://sochifi2026.cl/), Santiago (Chile).
 * 21/01/2026, [_Dipolar atomtronics circuits: magnetostirring and quantum control_](https://raw.githubusercontent.com/felipeisaule/felipeisaule.github.io/main/files/talks/2026_Atomtronics_USM.pdf), at Seminario [Grupo de Materia Condensada (SJ) - Universidad Técnica Federico Santa Maria](https://fisica.usm.cl/investigacion/fisica-de-materia-condensada/), Santiago (Chile).
 * 25/11/2025, [_Ultracold polarons and impurities in one-dimensional optical lattices_](https://raw.githubusercontent.com/felipeisaule/felipeisaule.github.io/main/files/talks/2025_Impurities_UB.pdf), at [HadNucAt - Universitat de Barcelona](https://sites.google.com/fqa.ub.edu/hadnucatub/home) Seminar, Barcelona (Spain).
 * 07/11/2025, [_Counterflow of impurities in harmonically confined optical lattices_](https://raw.githubusercontent.com/felipeisaule/felipeisaule.github.io/main/files/talks/2025_Counterflow_QUOST.pdf), at [QUOST IX](https://sites.google.com/view/quost-ix), Valparaiso (Chile).
@@ -41,7 +42,7 @@ classes: wide
 * 13-15/06/2022, [_Quantum phases of bosonic chiral molecules in helicity lattices_](https://raw.githubusercontent.com/felipeisaule/felipeisaule.github.io/main/files/posters/2022_HelicityLattice_ICOAM2022.pdf), at [_ICOAM2022 Conference_](https://events.tuni.fi/icoam2022/), Tampere (Finland).
 * 13/09/2021, [_Renormalisation-group study of Bose Polarons_](https://raw.githubusercontent.com/felipeisaule/felipeisaule.github.io/main/files/posters/2021_BosePolarons_BEC21.pdf), at [_BEC2021 Conference_](https://bec2021.org/), Online/Sant Feliu (Spain).
 * 15/07/2024, [_From linear to hydrodynamic fluctuations_](https://raw.githubusercontent.com/felipeisaule/felipeisaule.github.io/main/files/posters/2018_AP_ERG2018.pdf), at [_ERG2018 Conference_](https://erg2018.sciencesconf.org), Paris (France).
-* 26-27/12/2014, [_Structure and cooling of neutron stars: nuclear pairing and superfluid effects_](https://raw.githubusercontent.com/felipeisaule/felipeisaule.github.io/main/files/posters/2014_NStars_SimposioCL.pdf), at [_XIX Chilean Physics Symposium_](https://fisica.udec.cl/es/xix-simposio-chileno-de-fisica-2014-26-28-noviembre/), Concepción (Chile).
+* 26-27/12/2014, [_Structure and cooling of neutron stars: nuclear pairing and superfluid effects_](https://raw.githubusercontent.com/felipeisaule/felipeisaule.github.io/main/files/posters/2014_NStars_SimposioCL.pdf), at [_XIX Simposio Chileno de Física_](https://fisica.udec.cl/es/xix-simposio-chileno-de-fisica-2014-26-28-noviembre/), Concepción (Chile).
 
 
 ## Lectures
